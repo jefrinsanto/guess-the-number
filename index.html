@@ -1,0 +1,58 @@
+<!--
+<h1 id = "one">HELLO WORLD</h1>
+<button onclick="change()" class="btn1">CHANGE</button>
+
+
+<style>
+    .btn1{
+        background-color: antiquewhite;
+        border-radius: 20px;
+    }
+</style>
+
+<script>
+   var el1 = document.getElementById("one")
+   console.log(el1.textContent)
+
+   function change(){
+        el1.textContent = "BYE WORLD"
+   }
+  
+</script>
+-->
+
+<input id = "num1">
+<input id = "num2">
+<button onclick="ans()" class="btn1">ADD</button>
+<p id="res">Result</p>
+<style>
+    body{
+        background-color: bisque;
+    }
+    .btn1{
+        border-radius :20px;
+        background-color: azure;
+
+    }
+</style>
+
+<script>
+    //Selecting 1st box
+    var n1 = document.getElementById("num1")
+    var n2 = document.getElementById("num2")
+    //selecting result
+    var r1 = document.getElementById("res")
+
+    //console.log(n1.value)
+   // console.log(n2.value)
+
+   
+   // console.log(total)
+
+   function ans(){
+     var boxv1 = Number(n1.value)
+    var boxv2 = Number(n2.value)
+    var total = boxv1 + boxv2 
+   r1.textContent=total
+   }
+</script>

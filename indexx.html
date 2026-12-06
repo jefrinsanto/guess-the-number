@@ -1,0 +1,229 @@
+<!--
+<h1 class="one">Guess The Number</h1>
+<input id="guessn">
+<button onclick="check()" id="btn1">Check</button>
+<p id="result">You Are Right/Wrong</p>
+<style>
+
+.one{
+    text-align: center;
+    padding-top: 25px;
+    font-family: cursive;
+    color: rgb(67, 15, 15);
+}
+#guessn{
+     text-align: center;
+    margin-left: 650px;
+    border-color: rgb(50, 43, 43);
+}
+#btn1{
+    color: black;
+    background-color: aliceblue;
+}
+#result{
+    text-align: center;
+}
+
+</style>
+
+
+
+<script>
+//select input
+
+var gn = document.getElementById("guessn")
+var res = document.getElementById("result")
+var random = Math.floor(Math.random()*10)+1
+console.log(random);
+
+function check(){
+    var entern = gn.value
+    if(Number(entern) == random){
+       res.textContent = "You Are Right!"
+       alert("You Won!")
+    }else{
+       res.textContent = "You are Wrong!"
+    }
+
+}
+
+
+</script>
+
+-->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Number Quest</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #090b18;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.container {
+    width: 420px;
+    padding: 45px 35px;
+    text-align: center;
+    background: #14172b;
+    border: 1px solid #34365c;
+    border-radius: 22px;
+    box-shadow: 0 0 40px rgba(116, 75, 255, 0.2);
+}
+
+.tag {
+    display: inline-block;
+    background: #272044;
+    color: #ad91ff;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+h1 span {
+    color: #a78bfa;
+}
+
+.subtitle {
+    color: #999bb3;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.number {
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+#guessn {
+    width: 100%;
+    padding: 16px;
+    background: #0c0e1c;
+    border: 1px solid #41436b;
+    border-radius: 12px;
+    color: white;
+    font-size: 20px;
+    text-align: center;
+    outline: none;
+    margin-bottom: 18px;
+}
+
+#guessn:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 12px #7955d855;
+}
+
+#btn1 {
+    width: 100%;
+    padding: 16px;
+    background: linear-gradient(90deg, #7655ed, #a855f7);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#btn1:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 25px #8655f777;
+}
+
+#result {
+    margin-top: 25px;
+    color: #c4b5fd;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.footer {
+    color: #686b87;
+    font-size: 12px;
+    margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="tag">✦ NUMBER CHALLENGE</div>
+
+    <h1>Guess The <span>Number</span></h1>
+
+    <p class="subtitle">
+        Test your luck and challenge your mind.
+        <br>
+        Guess a number between 1 and 10.
+    </p>
+
+    <div class="number">🎯</div>
+
+    <input id="guessn" type="number"
+    placeholder="Enter your number" min="1" max="10">
+
+    <button onclick="check()" id="btn1">
+        CHECK YOUR GUESS →
+    </button>
+
+    <p id="result">Ready to play?</p>
+
+    <p class="footer">THINK SMART. GUESS RIGHT. WIN BIG.</p>
+
+</div>
+
+<script>
+
+var gn = document.getElementById("guessn")
+var res = document.getElementById("result")
+
+var random = Math.floor(Math.random()*10)+1
+
+console.log(random);
+
+function check(){
+
+    var entern = gn.value
+
+    if(entern == ""){
+        res.textContent = "Please enter a number!"
+    }
+    else if(Number(entern) == random){
+        res.textContent = "🎉 You Are Right!"
+        alert("You Won!")
+    }
+    else{
+        res.textContent = "❌ You Are Wrong! Try Again"
+    }
+
+}
+
+</script>
+
+</body>
+</html>
